@@ -1,0 +1,135 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: black;
+}
+
+#articleContainer:first-child {
+    margin-top: 20px;
+}
+
+
+#articleContainer {
+
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: auto;
+    width: 400px;
+
+
+
+    article {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        width: 100%;
+        height: 300px;
+        border: solid white 2px;
+        border-radius: 24px;
+        padding: 8px;
+    }
+
+    #authorContainer {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: #0ae448;
+        text-align: center;
+        width: 100%;
+        height: 40px;
+        border-radius: 16px 16px 0 0;
+        font-size: 25px;
+
+    }
+
+    #contentContainer {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+        width: 100%;
+        gap: 20px;
+        color: white;
+
+        h2 {
+            margin-bottom: 15px;
+        }
+
+        p {
+            text-align: start;
+            padding-left: 10px;
+        }
+
+
+    }
+
+    #buttonContainer {
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+
+        button {
+            align-items: center;
+            background-image: linear-gradient(144deg, #0ae448, #59d37b 60%, #ffffff);
+            border: 0;
+            border-radius: 8px;
+            box-sizing: border-box;
+            color: #ffffff;
+            display: flex;
+            font-size: 18px;
+            justify-content: center;
+            line-height: 1em;
+            max-width: 100%;
+            min-width: 140px;
+            padding: 3px;
+            text-decoration: none;
+            user-select: none;
+            -webkit-user-select: none;
+            touch-action: manipulation;
+            white-space: nowrap;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        button:active,
+        button:hover {
+            outline: 0;
+            color: black;
+        }
+
+        button span {
+            background-color: rgb(0, 0, 0);
+            padding: 8px 16px;
+            border-radius: 6px;
+            width: 100%;
+            height: 100%;
+            transition: 300ms;
+        }
+
+        button:hover span {
+            background: none;
+        }
+
+        button:active {
+            transform: scale(0.9);
+        }
+
+    }
+
+    #formEdit {
+        display: flex;
+        flex-direction: column;
+        gap: 60px;
+    }
+
+
+
+
+}
